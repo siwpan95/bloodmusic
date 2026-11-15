@@ -14,3 +14,13 @@ soundfile
 tomli
 torch
 # local deps (sibling projects, not pip): bloodmusic
+
+# allin-repocheck-r6-fix (2026-11-15)
+audioop-lts
+openai
+
+# allin-r6-local-dep (2026-11-15)
+-e ./games/zhuangtaiji/web
+
+# allin-r6-local (2026-11-15) 运行时注入的内部模块声明
+# r6-local: acestep
