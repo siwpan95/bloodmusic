@@ -1,6 +1,6 @@
-D:\allin\bloodmusic\154937272.md
-D:\allin\bloodmusic\detail.html.md
-D:\allin\bloodmusic\detail.html (2).md
-D:\allin\bloodmusic\594_python_sound_generation_synthesis_with_python.html.md
-D:\allin\bloodmusic\procedural-audio.md
-D:\allin\bloodmusic\
+154937272.md  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
+detail.html.md  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
+detail.html (2).md  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
+594_python_sound_generation_synthesis_with_python.html.md  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
+procedural-audio.md  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
+  # 去符盘：原路径已替换为仓内相对路径（盘符随机器）
