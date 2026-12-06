@@ -1,7 +1,7 @@
 # 知识资产声明 —— bloodmusic 仓（S4 批量起草 2026-12-06；role/资产为机器草稿，待核）
 schema: pkm/entry/v0
 repo: bloodmusic
-role: [![PyPI](https://img.shields.io/pypi/v/bloodmusic)](https://
+role: BloodMusic 多风格专辑工程（音频采样库 + 混音引擎的产出面）
 owner: SIWPAN
 assets:
   - path: docs/*.md
